@@ -1,0 +1,31 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+*.log
+*.ctxt
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# IDE
+.settings/
+.project
+.classpath
+.factorypath
+.idea/
+*.iml
+.vscode/
+bin/
+dependency-reduced-pom.xml
+
+# System
+Thumbs.db
+.DS_Store
+
+*.tgz
+*.log
+kafka-server/tmp/
+node_modules/
